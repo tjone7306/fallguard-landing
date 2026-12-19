@@ -1,533 +1,382 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — FallGuard 3.6</title>
-  <meta name="description" content="FallGuard 3.6 Privacy Policy — learn what minimal data FallGuard uses to deliver free family fall alerts on Apple Watch and iPhone. No HealthKit, no ads, no trackers, never calls 911." />
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Privacy Policy — FallGuard 3.6" />
-  <meta property="og:description" content="FallGuard collects only the minimum data needed to alert your family when a fall occurs. No HealthKit, no ads, no trackers." />
-  <meta property="og:url" content="https://fallguard.me/privacy.html" />
-  <meta property="og:image" content="https://fallguard.me/fallguard_icon.png" />
-  <meta name="theme-color" content="#0A0F0D" />
-  <link rel="icon" href="fallguard_icon.png" />
-  <link rel="apple-touch-icon" href="fallguard_icon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy: FallGuard</title>
+  <meta name="description" content="FallGuard privacy policy. Plain-English explanation of what FallGuard 3.6 collects, how family alerts work, and what we never collect.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://fallguard.me/privacy.html">
+  <meta property="og:title" content="Privacy Policy: FallGuard">
+  <meta property="og:description" content="Plain-English privacy policy for FallGuard 3.6. No HealthKit, no ads, no third-party trackers, and optional features off by default.">
+  <meta property="og:image" content="https://fallguard.me/fallguard_icon.png">
+  <link rel="icon" type="image/png" href="fallguard_icon.png">
+  <link rel="apple-touch-icon" href="fallguard_icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <style>
     :root {
-      --bg: #0A0F0D;
-      --surface: #151E1A;
-      --surface-elevated: #1F2C27;
-      --border: rgba(124, 142, 134, 0.28);
-      --border-strong: #7C8E86;
-
-      --text: #FFFFFF;
-      --text-secondary: #DCE7E2;
-      --text-muted: #93A89E;
-
-      --mint: #7BF0BC;
-      --mint-hover: #96F5CA;
-      --mint-ink: #03140D;
-      --mint-soft: rgba(123, 240, 188, 0.12);
-      --mint-border: rgba(123, 240, 188, 0.34);
-
-      --coral: #FFB4A4;
-      --coral-soft: rgba(255, 180, 164, 0.13);
-      --coral-border: rgba(255, 180, 164, 0.34);
-
-      --blue: #8EC8FF;
-      --blue-soft: rgba(142, 200, 255, 0.13);
-      --blue-border: rgba(142, 200, 255, 0.32);
-
-      --amber: #FFD166;
-      --amber-soft: rgba(255, 209, 102, 0.13);
-      --amber-border: rgba(255, 209, 102, 0.32);
-
-      --radius-xl: 26px;
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --maxw: 1120px;
+      --bg: #F7F6F3;
+      --surface: #EFECE6;
+      --ink: #111111;
+      --ink-secondary: #555552;
+      --hairline: rgba(17, 17, 17, 0.12);
+      --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+      --max-w: 1220px;
+      --prose-w: 740px;
+      --pad-x: clamp(20px, 4vw, 48px);
     }
 
     *, *::before, *::after {
       box-sizing: border-box;
-      margin: 0;
-      padding: 0;
     }
 
     html {
-      scroll-behavior: smooth;
-      background: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      background-color: var(--bg);
+      color: var(--ink);
     }
 
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', sans-serif;
-      background:
-        radial-gradient(900px 500px at 80% -10%, rgba(123, 240, 188, 0.08), transparent 65%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.65;
+      background-color: var(--bg);
+      color: var(--ink);
     }
 
     a {
-      color: var(--mint);
-      text-decoration: none;
-    }
-
-    a:hover {
+      color: var(--ink);
       text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+      text-decoration-color: rgba(17, 17, 17, 0.35);
+      transition: text-decoration-color 0.15s ease;
     }
 
-    img {
-      max-width: 100%;
-      display: block;
+    a:hover,
+    a:focus-visible {
+      text-decoration-color: var(--ink);
     }
 
-    .wrap {
-      max-width: var(--maxw);
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
       margin: 0 auto;
-      padding: 0 24px;
+      padding-left: var(--pad-x);
+      padding-right: var(--pad-x);
     }
 
-    /* ---------- NAVBAR ---------- */
-    header.nav {
+    /* Navigation */
+    .site-header {
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(10, 15, 13, 0.86);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border);
+      background-color: rgba(247, 246, 243, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--hairline);
     }
 
-    .nav-inner {
+    .nav-bar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      height: 70px;
+      height: 68px;
+      gap: 24px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 11px;
-      font-weight: 800;
-      font-size: 1.15rem;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--ink);
+      font-weight: 600;
+      font-size: 1.0625rem;
       letter-spacing: -0.02em;
-      color: var(--text);
-      text-decoration: none;
-    }
-
-    .brand:hover {
-      text-decoration: none;
     }
 
     .brand img {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      border: 1px solid var(--border);
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      object-fit: cover;
+      display: block;
     }
 
-    .nav-right {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-    }
-
-    .nav-back {
-      color: var(--text-secondary);
-      font-weight: 600;
-      font-size: 0.92rem;
-    }
-
-    .nav-back:hover {
-      color: var(--text);
+    .nav-home {
       text-decoration: none;
+      font-size: 0.9375rem;
+      color: var(--ink-secondary);
+      transition: color 0.15s ease;
     }
 
-    .btn-mint {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 10px 18px;
-      border-radius: 999px;
-      background: var(--mint);
-      color: var(--mint-ink);
-      font-weight: 700;
-      font-size: 0.88rem;
-      text-decoration: none;
-      transition: background-color 0.16s ease, transform 0.14s ease;
-      white-space: nowrap;
+    .nav-home:hover,
+    .nav-home:focus-visible {
+      color: var(--ink);
     }
 
-    .btn-mint:hover {
-      background: var(--mint-hover);
-      text-decoration: none;
-      transform: translateY(-1px);
+    /* Document Layout */
+    .policy-main {
+      padding: clamp(48px, 6vw, 84px) 0 clamp(72px, 8vw, 112px);
     }
 
-    /* ---------- POLICY CONTENT ---------- */
     .policy-wrap {
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 52px 24px 88px;
+      max-width: var(--prose-w);
     }
 
-    .eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--mint);
-      margin-bottom: 12px;
+    .policy-meta {
+      font-size: 0.875rem;
+      color: var(--ink-secondary);
+      margin: 0 0 14px;
     }
 
-    h1 {
-      font-size: clamp(2rem, 4.5vw, 2.75rem);
-      font-weight: 800;
-      letter-spacing: -0.025em;
-      line-height: 1.12;
-      margin-bottom: 10px;
+    .policy-wrap h1 {
+      font-family: var(--font-serif);
+      font-weight: 400;
+      font-size: clamp(2.35rem, 4.2vw, 3.4rem);
+      line-height: 1.08;
+      letter-spacing: -0.026em;
+      color: var(--ink);
+      margin: 0 0 22px;
+      font-optical-sizing: auto;
     }
 
-    .effective-date {
-      color: var(--text-muted);
-      font-size: 0.94rem;
-      margin-bottom: 28px;
+    .policy-intro {
+      font-size: 1.0875rem;
+      line-height: 1.65;
+      color: var(--ink-secondary);
+      margin: 0 0 36px;
     }
 
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 12px;
-      margin-bottom: 28px;
+    .summary-strip {
+      background-color: var(--surface);
+      border-top: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      padding: 24px 28px;
+      margin: 0 0 48px;
     }
 
-    .summary-pill {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 15px 16px;
-    }
-
-    .summary-pill strong {
-      display: block;
-      font-size: 0.95rem;
-      margin-bottom: 4px;
-    }
-
-    .summary-pill span {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      line-height: 1.45;
-      display: block;
-    }
-
-    .summary-pill.mint strong { color: var(--mint); }
-    .summary-pill.blue strong { color: var(--blue); }
-    .summary-pill.coral strong { color: var(--coral); }
-
-    @media (max-width: 700px) {
-      .summary-grid {
-        grid-template-columns: 1fr;
-      }
-      .nav-back {
-        display: none;
-      }
-    }
-
-    .highlight-box {
-      background: var(--surface);
-      border: 1px solid var(--mint-border);
-      border-left: 4px solid var(--mint);
-      border-radius: var(--radius-md);
-      padding: 18px 20px;
-      margin-bottom: 36px;
-      color: var(--text-secondary);
-      font-size: 0.97rem;
-    }
-
-    .policy-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-xl);
-      padding: 36px 34px;
-    }
-
-    @media (max-width: 600px) {
-      .policy-card {
-        padding: 24px 20px;
-      }
-    }
-
-    h2 {
-      font-size: 1.24rem;
-      font-weight: 700;
-      color: var(--text);
+    .summary-strip h2 {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: 1.25rem;
       letter-spacing: -0.015em;
-      margin-top: 34px;
-      margin-bottom: 12px;
-      padding-top: 24px;
-      border-top: 1px solid rgba(124, 142, 134, 0.18);
+      color: var(--ink);
+      margin: 0 0 12px;
     }
 
-    .policy-card h2:first-child {
-      margin-top: 0;
-      padding-top: 0;
-      border-top: 0;
+    .summary-strip ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--ink-secondary);
+      font-size: 0.9625rem;
     }
 
-    h3 {
+    .summary-strip li + li {
+      margin-top: 8px;
+    }
+
+    .policy-section {
+      padding: 32px 0;
+      border-top: 1px solid var(--hairline);
+    }
+
+    .policy-section h2 {
+      font-family: var(--font-serif);
+      font-weight: 500;
+      font-size: clamp(1.45rem, 2.2vw, 1.8rem);
+      line-height: 1.2;
+      letter-spacing: -0.018em;
+      color: var(--ink);
+      margin: 0 0 14px;
+    }
+
+    .policy-section h3 {
+      font-family: var(--font-sans);
       font-size: 1rem;
-      font-weight: 700;
-      color: var(--mint);
-      margin-top: 18px;
-      margin-bottom: 8px;
+      font-weight: 600;
+      color: var(--ink);
+      margin: 22px 0 8px;
     }
 
-    p {
-      color: var(--text-secondary);
-      margin-bottom: 14px;
-      font-size: 0.96rem;
+    .policy-section p {
+      margin: 0 0 14px;
+      color: var(--ink-secondary);
+      font-size: 0.9875rem;
+      line-height: 1.68;
     }
 
-    ul {
-      margin: 0 0 16px 20px;
-      color: var(--text-secondary);
-      font-size: 0.96rem;
-    }
-
-    li {
-      margin-bottom: 8px;
-    }
-
-    li strong {
-      color: var(--text);
-    }
-
-    .opt-tag {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 999px;
-      margin-left: 6px;
-      vertical-align: middle;
-      background: rgba(147, 168, 158, 0.15);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-    }
-
-    .contact-box {
-      background: var(--surface-elevated);
-      border: 1px solid var(--border-strong);
-      border-radius: var(--radius-md);
-      padding: 18px 20px;
-      margin-top: 12px;
-    }
-
-    .contact-box p:last-child {
+    .policy-section p:last-child {
       margin-bottom: 0;
     }
 
-    /* ---------- FOOTER ---------- */
-    footer {
-      border-top: 1px solid var(--border);
-      background: #080C0A;
-      padding: 36px 24px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 0.86rem;
+    .policy-section ul {
+      margin: 10px 0 14px;
+      padding-left: 20px;
+      color: var(--ink-secondary);
+      font-size: 0.975rem;
+      line-height: 1.66;
     }
 
-    footer .foot-links {
+    .policy-section li + li {
+      margin-top: 10px;
+    }
+
+    .policy-section strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--hairline);
+      background-color: var(--bg);
+      padding: 28px 0;
+    }
+
+    .footer-inner {
       display: flex;
-      justify-content: center;
-      gap: 20px;
       flex-wrap: wrap;
-      margin-bottom: 12px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px 28px;
+      font-size: 0.875rem;
+      color: var(--ink-secondary);
     }
 
-    footer a {
-      color: var(--text-secondary);
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 24px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
     }
 
-    footer a:hover {
-      color: var(--mint);
+    .footer-links a {
+      text-decoration: none;
+      color: var(--ink-secondary);
+      transition: color 0.15s ease;
+    }
+
+    .footer-links a:hover,
+    .footer-links a:focus-visible {
+      color: var(--ink);
+    }
+
+    @media (max-width: 640px) {
+      .summary-strip {
+        padding: 20px;
+      }
     }
   </style>
 </head>
 <body>
-  <header class="nav">
-    <div class="wrap nav-inner">
-      <a class="brand" href="index.html">
-        <img src="fallguard_icon.png" alt="FallGuard app icon" width="36" height="36" />
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <img src="fallguard_icon.png" alt="FallGuard app icon" width="28" height="28">
         <span>FallGuard</span>
       </a>
-      <div class="nav-right">
-        <a class="nav-back" href="index.html">&larr; Back to Home</a>
-        <a class="btn-mint" href="https://apps.apple.com/us/app/fallguard-companion/id6761449719">Download Free</a>
-      </div>
+      <a href="index.html" class="nav-home">Home</a>
     </div>
   </header>
 
-  <main class="policy-wrap">
-    <span class="eyebrow">FallGuard 3.6 &middot; Privacy</span>
-    <h1>Privacy Policy</h1>
-    <p class="effective-date">Effective Date: December 18, 2026</p>
+  <main class="policy-main">
+    <div class="container">
+      <article class="policy-wrap">
+        <p class="policy-meta">Effective Date: December 18, 2026</p>
+        <h1>Privacy Policy</h1>
+        <p class="policy-intro">FallGuard is built to notify family when a loved one has a hard fall, while keeping personal data to the strict minimum required for alerts to work. This policy explains what FallGuard 3.6 collects, how it is used, and the choices you control.</p>
 
-    <div class="summary-grid">
-      <div class="summary-pill mint">
-        <strong>100% Free &amp; No Ads</strong>
-        <span>No paywall, no subscription, no ads, and no third-party ad or analytics trackers.</span>
-      </div>
-      <div class="summary-pill blue">
-        <strong>No HealthKit</strong>
-        <span>FallGuard never requests, accesses, or reads Apple HealthKit or medical data.</span>
-      </div>
-      <div class="summary-pill coral">
-        <strong>Never Calls 911</strong>
-        <span>Notifies designated family members directly — never triggers emergency dispatches.</span>
-      </div>
-    </div>
+        <section class="summary-strip" aria-label="Privacy summary">
+          <h2>The short version</h2>
+          <ul>
+            <li>FallGuard does not use HealthKit and never accesses Apple Health or medical records.</li>
+            <li>FallGuard is completely free, with no advertisements, no third-party ad trackers, and no data selling.</li>
+            <li>FallGuard never calls 911. Alerts go only to the family members you pair.</li>
+            <li>All five optional FallGuard 3.6 features are turned off by default.</li>
+          </ul>
+        </section>
 
-    <div class="highlight-box">
-      FallGuard is designed around minimal data collection and family privacy. We collect only what is needed to detect hard falls on Apple Watch and notify the caregivers you choose. We do not sell your data, we do not use HealthKit, and all new FallGuard 3.6 extras are optional and off by default.
-    </div>
+        <section class="policy-section">
+          <h2>1. Information used for core fall alerts</h2>
+          <p>To detect a hard fall on Apple Watch and notify paired family members on iPhone, FallGuard processes only the operational data necessary to deliver alerts and display basic watch status:</p>
+          <ul>
+            <li><strong>CoreMotion fall detection:</strong> FallGuard uses Apple's CoreMotion framework on Apple Watch to detect sudden impact and fall patterns. Motion sensor processing happens on the device to identify fall events; we do not sell motion data or build behavioral profiles.</li>
+            <li><strong>Watch connection and battery status:</strong> FallGuard sends periodic status check-ins (such as whether the watch is connected, on the wrist, its battery percentage, and the timestamp of the last check-in) so paired caregivers can see that protection is active.</li>
+            <li><strong>Pairing codes and device links:</strong> When you generate or enter a short pairing code, FallGuard stores the link between the wearer's device and each authorized caregiver's device, along with the display name you assign and any email addresses you choose to add to your alert email list.</li>
+            <li><strong>Apple Push Notification service (APNs) tokens:</strong> FallGuard stores each device's APNs push token solely to deliver fall alerts, test alerts, "I've got it" acknowledgements, and any optional reminders you enable.</li>
+            <li><strong>Alert history:</strong> Recent fall alerts, test alerts, and acknowledgements are stored so caregivers can review when an alert occurred and who responded.</li>
+          </ul>
+        </section>
 
-    <div class="policy-card">
-      <h2>1. Overview</h2>
-      <p>
-        FallGuard (&ldquo;the App&rdquo;) is a free Apple Watch and iPhone application developed by Tim Jones (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;). FallGuard detects hard falls on Apple Watch and immediately notifies designated family caregivers on their iPhone (and optional email alert list). This Privacy Policy explains what information FallGuard processes, how it is used, and the choices you control.
-      </p>
+        <section class="policy-section">
+          <h2>2. Optional features in FallGuard 3.6</h2>
+          <p>FallGuard 3.6 introduces five optional features. Every one of them is turned off by default and collects nothing unless you explicitly turn it on in the app:</p>
+          <ul>
+            <li><strong>Fall location in the caregiver app:</strong> If you enable this option and grant location permission, FallGuard requests a one-time GPS location only when a fall alert occurs so paired family members know where to go. FallGuard does not track or record continuous background location history.</li>
+            <li><strong>Help button:</strong> If enabled, tapping the Help button on Apple Watch or iPhone sends a manual help alert to your paired caregivers.</li>
+            <li><strong>Daily check-in:</strong> If enabled, FallGuard schedules a daily "Are you OK?" prompt on Apple Watch and shares the wearer's response ("I'm OK" or "Not now") with paired caregivers.</li>
+            <li><strong>Medication reminders:</strong> If enabled, FallGuard stores the reminder labels and schedules you enter so your Apple Watch can deliver friendly reminders on time.</li>
+            <li><strong>Quiet hours:</strong> If enabled, FallGuard stores your chosen overnight quiet window to pause non-urgent notifications while keeping hard-fall alerts active at all times.</li>
+          </ul>
+          <p>Caregivers may also optionally store a local emergency phone number inside the app for convenient manual dialing. FallGuard never dials 911 or any emergency service automatically.</p>
+        </section>
 
-      <h2>2. What FallGuard Does Not Do</h2>
-      <ul>
-        <li><strong>No HealthKit:</strong> FallGuard does not request permission for Apple HealthKit and never accesses, reads, or stores HealthKit data or medical records.</li>
-        <li><strong>Never calls 911:</strong> FallGuard is not a medical device or emergency dispatch service and never dials 911 automatically. In an emergency, always contact local emergency services directly.</li>
-        <li><strong>No ads or tracking SDKs:</strong> FallGuard is 100% free with no paywall, no subscription, no advertising, and no third-party advertising or analytics trackers.</li>
-        <li><strong>No user accounts required:</strong> You do not need to create an account or password to use FallGuard.</li>
-      </ul>
+        <section class="policy-section">
+          <h2>3. What FallGuard never collects</h2>
+          <ul>
+            <li><strong>No HealthKit or Apple Health access:</strong> FallGuard never requests HealthKit permissions and never reads, writes, or stores Apple Health data or medical records.</li>
+            <li><strong>No advertising or third-party tracking:</strong> FallGuard contains no third-party ad networks, no cross-app tracking SDKs, and no analytics brokers.</li>
+            <li><strong>No sale of personal data:</strong> We never sell, rent, or trade your information to any third party.</li>
+          </ul>
+        </section>
 
-      <h2>3. Information We Collect for Core Fall Alerts</h2>
-      <p>To connect a wearer&rsquo;s Apple Watch with family caregivers and deliver timely alerts, FallGuard processes only the following minimum data:</p>
+        <section class="policy-section">
+          <h2>4. How information is shared</h2>
+          <p>FallGuard shares status updates and alerts only with the family caregivers explicitly paired using your pairing code (and any alert email addresses you add). To deliver notifications reliably, FallGuard transmits push payloads through Apple's APNs infrastructure and its own minimal relay server. We may disclose information only if strictly required by applicable law.</p>
+        </section>
 
-      <h3>Fall Detection &amp; Watch Status</h3>
-      <ul>
-        <li><strong>CoreMotion fall detection events:</strong> Detected on Apple Watch using Apple&rsquo;s CoreMotion fall detection APIs so caregivers can be alerted when a hard fall happens.</li>
-        <li><strong>Watch connection, on-wrist status, and battery level:</strong> Periodic status updates showing whether the Apple Watch is connected, on the wearer&rsquo;s wrist, and its current battery percentage.</li>
-      </ul>
+        <section class="policy-section">
+          <h2>5. Retention, control, and deletion</h2>
+          <p>You remain in control of your family connections at all times:</p>
+          <ul>
+            <li>You can remove a paired caregiver or wearer directly inside Settings at any time.</li>
+            <li>You can turn off any optional FallGuard 3.6 feature or revoke iOS location and notification permissions at any time in Apple Settings.</li>
+            <li>To request deletion of your pairing records, alert history, or email address from our relay server, email <a href="mailto:timjones+fallguard@mail.grokbot.com">timjones+fallguard@mail.grokbot.com</a> and we will remove it promptly.</li>
+          </ul>
+        </section>
 
-      <h3>Family Pairing &amp; Alert Delivery</h3>
-      <ul>
-        <li><strong>Display names and pairing codes:</strong> A display name you choose and a randomly generated 6-digit family pairing code used to link a wearer&rsquo;s device with caregiver iPhones.</li>
-        <li><strong>Push notification tokens:</strong> Device tokens used exclusively to deliver alerts through Apple Push Notification service (APNs), along with alert history and one-tap &ldquo;I&rsquo;ve got it&rdquo; caregiver acknowledgements.</li>
-        <li><strong>Optional email alert list:</strong> Email addresses you optionally enter if you want fall alert emails sent alongside iPhone push notifications.</li>
-        <li><strong>Optional local emergency line:</strong> If a caregiver saves a local emergency phone number inside the app for quick dialing, it is stored locally on the device.</li>
-      </ul>
+        <section class="policy-section">
+          <h2>6. Important safety notice</h2>
+          <p>FallGuard is a family notification companion and is not a medical device or a substitute for emergency services. Fall detection relies on Apple Watch hardware sensors, watch battery life, and network connectivity, and no automated system can guarantee detection of every fall. FallGuard never calls 911.</p>
+        </section>
 
-      <h2>4. Optional FallGuard 3.6 Features (All Off by Default)</h2>
-      <p>
-        FallGuard 3.6 includes five optional convenience features. Every one of them is <strong>off by default</strong> and only processes data if you explicitly turn it on in Settings:
-      </p>
-      <ul>
-        <li>
-          <strong>Fall location in the caregiver app</strong><span class="opt-tag">Optional &middot; Off by default</span><br />
-          If enabled, GPS coordinates are captured <em>only</em> at the moment a fall alert (or manual Help request) fires so linked family caregivers know where to go. FallGuard does not perform continuous background location tracking.
-        </li>
-        <li>
-          <strong>Help button</strong><span class="opt-tag">Optional &middot; Off by default</span><br />
-          If enabled, tapping Help on Apple Watch or iPhone sends an immediate manual Help alert to linked caregivers (and optional email list), using the same delivery path as a fall alert.
-        </li>
-        <li>
-          <strong>Daily check-in</strong><span class="opt-tag">Optional &middot; Off by default</span><br />
-          If enabled, sends a gentle daily &ldquo;Are you OK?&rdquo; prompt on Apple Watch and shares the wearer&rsquo;s &ldquo;I&rsquo;m OK&rdquo; response (or unanswered check-in status) with linked caregivers.
-        </li>
-        <li>
-          <strong>Medication reminders</strong><span class="opt-tag">Optional &middot; Off by default</span><br />
-          If enabled, reminder schedules and labels you configure are used to deliver friendly reminders on Apple Watch.
-        </li>
-        <li>
-          <strong>Quiet hours</strong><span class="opt-tag">Optional &middot; Off by default</span><br />
-          If enabled, stores your preferred overnight schedule so non-urgent notifications are silenced while you rest. Urgent fall alerts remain active 24/7 regardless of quiet hours.
-        </li>
-      </ul>
-
-      <h2>5. How We Use Information</h2>
-      <p>Information processed by FallGuard is used solely to provide the app&rsquo;s safety and family-alert features:</p>
-      <ul>
-        <li>Delivering instant fall alerts, test alerts, optional Help requests, and &ldquo;I&rsquo;ve got it&rdquo; acknowledgements to linked family caregivers via APNs (and optional email list).</li>
-        <li>Displaying live watch connection, battery percentage, and on-wrist status in the caregiver companion app.</li>
-        <li>Operating any optional 3.6 features that you explicitly enable (fall location during an alert, Help button, daily check-in, medication reminders, and quiet hours).</li>
-      </ul>
-
-      <h2>6. Data Transmission, Storage &amp; Retention</h2>
-      <p>
-        Alert events, pairing codes, watch connection/battery status, and push delivery tokens are transmitted over HTTPS encryption to our backend infrastructure hosted on Google Cloud (United States) solely to relay notifications and maintain recent alert history between paired family devices.
-      </p>
-      <p>
-        Preferences, role settings, local emergency numbers, and local reminder schedules are stored on-device. We retain server-side pairing and alert records only as long as needed to operate the service and display alert history within the app.
-      </p>
-
-      <h2>7. Data Sharing</h2>
-      <p>We never sell, rent, or trade personal data. Data is shared only as necessary to deliver your alerts:</p>
-      <ul>
-        <li><strong>Linked family caregivers:</strong> Alerts, watch connection/battery/on-wrist status, &ldquo;I&rsquo;ve got it&rdquo; status, and any optional enabled 3.6 features (such as fall location during an alert or daily check-in status) are shared only with caregivers linked via your family pairing code (and any email addresses you add to your optional email alert list).</li>
-        <li><strong>Apple Push Notification service (APNs) &amp; email delivery:</strong> Used strictly to deliver notifications to your chosen recipients.</li>
-        <li><strong>Legal compliance:</strong> We may disclose information if required by applicable law or valid legal process.</li>
-      </ul>
-
-      <h2>8. Your Controls &amp; Rights</h2>
-      <ul>
-        <li><strong>Manage optional features:</strong> Turn any optional 3.6 feature on or off anytime in FallGuard Settings.</li>
-        <li><strong>Revoke permissions:</strong> Disable notifications or optional location permissions anytime in iOS or watchOS Settings.</li>
-        <li><strong>Unlink caregivers or remove emails:</strong> Remove linked caregivers or email list entries directly inside the app at any time.</li>
-        <li><strong>Delete your data:</strong> Uninstalling FallGuard removes locally stored data. To request deletion of server-side pairing records or alert history, email us at the address below.</li>
-      </ul>
-
-      <h2>9. Children&rsquo;s Privacy</h2>
-      <p>
-        FallGuard is not directed at children under 13, and we do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information, please contact us and we will promptly delete it.
-      </p>
-
-      <h2>10. Security</h2>
-      <p>
-        We use industry-standard safeguards, including HTTPS/TLS encryption for all data in transit and secure platform storage on Apple devices. While we take privacy and security seriously, no method of electronic transmission or storage is 100% infallible.
-      </p>
-
-      <h2>11. Changes to This Policy</h2>
-      <p>
-        We may update this Privacy Policy as FallGuard evolves. When we make material updates, we will revise the &ldquo;Effective Date&rdquo; at the top of this page.
-      </p>
-
-      <h2>12. Contact Us</h2>
-      <p>If you have questions about this Privacy Policy or would like to request data deletion, please contact:</p>
-      <div class="contact-box">
-        <p><strong>Tim Jones &mdash; FallGuard</strong></p>
-        <p>Email: <a href="mailto:timjones+fallguard@mail.grokbot.com">timjones+fallguard@mail.grokbot.com</a></p>
-        <p>Website: <a href="https://fallguard.me">https://fallguard.me</a></p>
-      </div>
+        <section class="policy-section">
+          <h2>7. Updates and contact</h2>
+          <p>If we make meaningful changes to this privacy policy, we will update the effective date at the top of this page. For any privacy questions, support requests, or data deletion inquiries, contact the developer directly at <a href="mailto:timjones+fallguard@mail.grokbot.com">timjones+fallguard@mail.grokbot.com</a>.</p>
+        </section>
+      </article>
     </div>
   </main>
 
-  <footer>
-    <div class="foot-links">
-      <a href="index.html">Home</a>
-      <a href="privacy.html">Privacy Policy</a>
-      <a href="mailto:timjones+fallguard@mail.grokbot.com">Contact</a>
-      <a href="https://apps.apple.com/us/app/fallguard-companion/id6761449719">App Store</a>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Copyright 2026 FallGuard</span>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="mailto:timjones+fallguard@mail.grokbot.com">Contact</a></li>
+        <li><a href="https://apps.apple.com/us/app/fallguard-companion/id6761449719" target="_blank" rel="noopener noreferrer">App Store</a></li>
+      </ul>
     </div>
-    <div>&copy; 2026 FallGuard. All rights reserved. FallGuard uses No HealthKit and never calls 911.</div>
   </footer>
 </body>
 </html>
